@@ -1,0 +1,10 @@
+[project]
+name = "arch-guard-lite"
+version = "1.0.0"
+description = "Zero-dependency Python static architecture boundary analyzer for TypeScript/JS and Kotlin/Java."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.scripts]
+arch-guard-lite = "arch_guard.cli:main"

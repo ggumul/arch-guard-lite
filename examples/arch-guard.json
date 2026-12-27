@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "id": "domain-no-infra",
+      "from": ["src/domain/*.kt", "src/domain/*.java"],
+      "forbid": ["com.example.infra.*", "org.springframework.*"],
+      "message": "Domain layer must not depend on infrastructure or framework packages."
+    },
+    {
+      "id": "ui-no-db",
+      "from": ["src/ui/*.ts", "src/ui/*.tsx"],
+      "forbid": ["*/db/*", "pg", "prisma*"],
+      "message": "UI layer must call services instead of importing database modules directly."
+    }
+  ]
+}

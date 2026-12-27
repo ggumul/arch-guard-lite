@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Static Architecture Analyzer Flow">
+  <rect width="880" height="220" rx="14" fill="#0b1220"/>
+  <rect x="28" y="42" width="185" height="136" rx="12" fill="#132038" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="120" y="78" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">Source Tree</text>
+  <text x="120" y="108" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">TypeScript / JS</text>
+  <text x="120" y="130" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Kotlin / Java</text>
+  <text x="120" y="154" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11">arch-guard.json rules</text>
+  <line x1="213" y1="110" x2="275" y2="110" stroke="#64748b" stroke-width="2"/>
+  <polygon points="275,104 287,110 275,116" fill="#64748b"/>
+  <rect x="289" y="42" width="265" height="136" rx="12" fill="#0f2530" stroke="#10b981" stroke-width="1.8"/>
+  <text x="421" y="78" text-anchor="middle" fill="#34d399" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" font-weight="700">Boundary Evaluator</text>
+  <text x="421" y="108" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Zero-dependency scanner</text>
+  <text x="421" y="130" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Glob rule matching</text>
+  <text x="421" y="152" text-anchor="middle" fill="#38bdf8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Baseline gradual adoption</text>
+  <line x1="554" y1="110" x2="616" y2="110" stroke="#10b981" stroke-width="2"/>
+  <polygon points="616,104 628,110 616,116" fill="#10b981"/>
+  <rect x="630" y="42" width="222" height="136" rx="12" fill="#132038" stroke="#64748b" stroke-width="1.5"/>
+  <text x="741" y="78" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700">CI Reports</text>
+  <text x="741" y="108" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">SARIF 2.1.0</text>
+  <text x="741" y="130" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">JUnit XML</text>
+  <text x="741" y="152" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Markdown PR Summary</text>
+</svg>
